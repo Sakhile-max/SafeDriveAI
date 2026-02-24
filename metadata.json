@@ -1,0 +1,8 @@
+{
+  "name": "SafeDrive AI",
+  "description": "A non-intrusive safety layer for e-hailing drivers featuring passive AI voice monitoring, persistent overlay, and community guardian network.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
